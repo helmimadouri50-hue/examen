@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Merriweather:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+
+  --color-primaire: #2563EB;
+  --color-secondaire: #F59E0B;
+
+  --font-titre: "Itim", cursive;
+  --font-corps: "Merriweather", serif;
+
+}
+
+
+/* Style global */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Merriweather", serif;
+}
+
+
+/* Titres + Navbar */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+nav,
+button {
+  font-family: "Itim", cursive;
+}
+
+
+/* Texte */
+
+p {
+  font-family: "Merriweather", serif;
+}
+
+
+/* Liens */
+
+a {
+  text-decoration: none;
+}
