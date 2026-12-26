@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Tunis 24
 
-## Getting Started
+Site d'actualités sur le développement web, l'intelligence artificielle et le cloud, réalisé avec Next.js (App Router) et Tailwind CSS.
 
-First, run the development server:
+## Fonctionnalités
+
+- Liste d'articles avec image, catégorie, extrait et auteur (`/news`)
+- Une page par article grâce aux routes dynamiques (`/news/[id]`), et une page 404 si l'article n'existe pas
+- Formulaires d'abonnement et de contact, avec vérification des champs et messages d'erreur en français
+- Images optimisées avec `next/image`
+
+C'est un projet d'apprentissage : les 20 articles sont des exemples écrits dans un fichier JavaScript, et les formulaires vérifient les données mais ne les envoient pas encore à un serveur.
+
+## Technologies
+
+- Next.js 16 et React 19, en JavaScript
+- Tailwind CSS 4
+- React Hook Form et Yup pour les formulaires
+
+## Lancer le projet
 
 ```bash
+git clone https://github.com/helmimadouri50-hue/examen.git
+cd examen
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Le site s'ouvre sur http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+  components/      NavBar, Footer, Hero, NewsList, NewsCard, NewsDetailsCard
+  data/news.js     les articles
+  news/            la liste et la page d'un article ([id])
+  catalogue/       les catégories
+  abonnement/      formulaire d'abonnement
+  contact/         formulaire de contact
+```
 
-## Learn More
+## Auteur
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Helmi Madouri, développeur Front-End junior – [github.com/helmimadouri50-hue](https://github.com/helmimadouri50-hue)
