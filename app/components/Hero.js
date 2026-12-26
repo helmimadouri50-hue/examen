@@ -18,7 +18,7 @@ backgroundImage:
 
 
 <h1 className="text-5xl font-titre">
-TechNews
+Tunis 24
 </h1>
 
 
@@ -45,7 +45,7 @@ Lire les Actus
 href="/abonnement"
 className="bg-primaire px-6 py-3 rounded-lg"
 >
-S'abonner
+S&apos;abonner
 </Link>
 
 

@@ -145,7 +145,7 @@ export default function Abonnement() {
             {...register("conditions")}
           />
 
-          J'accepte les conditions
+          J&apos;accepte les conditions
 
         </label>
 
@@ -160,7 +160,7 @@ export default function Abonnement() {
         <button
           className="bg-secondaire text-white px-6 py-3 rounded"
         >
-          S'abonner
+          S&apos;abonner
         </button>
 
 

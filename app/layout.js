@@ -9,7 +9,7 @@ export const metadata = {
     "Actualités du développement Web, IA et nouvelles technologies",
 
   description:
-    "TechNews est un site d'actualités consacré au développement Web et à l'intelligence artificielle",
+    "Tunis 24 est un site d'actualités consacré au développement Web et à l'intelligence artificielle",
 };
 
 

@@ -12,7 +12,7 @@ return(
 
 
 <p className="font-corps">
-Helmi Madouri - TechNews © 2026
+Helmi Madouri - Tunis 24 © 2026
 </p>
 
 
